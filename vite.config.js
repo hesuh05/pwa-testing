@@ -26,13 +26,13 @@ export default defineConfig({
           {
             src: '/screenshots/strawberry.jpg',
             sizes: '642x350',
-            type: 'image/jpg',
+            type: 'image/jpeg',
             form_factor: 'wide'
           },
           {
             src: '/screenshots/bird.jpg',
             sizes: '640x840',
-            type: 'image/jpg',
+            type: 'image/jpeg',
             form_factor: 'narrow'
           }
         ],
@@ -40,6 +40,11 @@ export default defineConfig({
           {
             src: '/icons/sign-check.png',
             sizes: '1024x1024',
+            type: 'image/png'
+          },
+          {
+            src: '/icons/sign-logo.png',
+            sizes: '192x192',
             type: 'image/png'
           },
           {
